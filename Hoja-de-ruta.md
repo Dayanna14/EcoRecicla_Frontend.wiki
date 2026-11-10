@@ -15,14 +15,14 @@ El frontend tiene **45 historias de usuario** (HUF01–HUF45). Las repartimos en
 
 ## Sprints
 
-### ✅ Sprint 3 — Tablas sin llaves foráneas
+### ✅ Sprint 3 — Tablas sin llaves foráneas (terminado)
 | HU | Nombre | Responsable |
 |---|---|---|
 | HUF04–HUF08 | Registrar, listar, actualizar, eliminar y buscar roles | Dayana |
 | HUF17–HUF21 | Tipos de recompensa (registrar, listar, actualizar, eliminar, buscar) | Axel |
 | HUF36–HUF39 | Materiales (registrar, listar, actualizar, eliminar) | Axel |
 
-### ✅ Sprint 4 — Tablas con llaves foráneas y mapa
+### 🔄 Sprint 4 — Tablas con llaves foráneas y mapa (en curso: Centros ✅, el resto en avance)
 | HU | Nombre | Responsable |
 |---|---|---|
 | HUF22 | Registrar centro de acopio con ubicación en el mapa | Dayana |
